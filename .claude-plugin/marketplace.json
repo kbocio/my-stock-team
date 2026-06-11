@@ -1,0 +1,17 @@
+{
+  "name": "my-stock-team-marketplace",
+  "owner": {
+    "name": "stock-team"
+  },
+  "description": "주식 리서치 협업 에이전트 + PPTX 리포트 플러그인 카탈로그입니다.",
+  "plugins": [
+    {
+      "name": "my-stock-team",
+      "source": "./",
+      "description": "5인 애널리스트 협업 → 검증 → 디자인된 PPTX 리포트. 가치·펀더멘탈, 장기 보유 관점.",
+      "version": "1.0.0",
+      "category": "finance",
+      "keywords": ["stock", "equity-research", "pptx", "analyst"]
+    }
+  ]
+}

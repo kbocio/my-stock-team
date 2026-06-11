@@ -1,0 +1,8 @@
+{
+  "name": "my-stock-team",
+  "displayName": "My Stock Team",
+  "description": "종목명을 입력하면 5인 애널리스트 에이전트(재무·시장기술·뉴스심리·리스크·검증)가 협업해 가치·펀더멘탈 리서치를 만들고, 검증 통과 후 디자인된 PPTX 리포트로 내보내는 주식 분석 플러그인입니다.",
+  "version": "1.0.0",
+  "keywords": ["stock", "equity-research", "pptx", "finance", "analyst", "korean"],
+  "license": "MIT"
+}
